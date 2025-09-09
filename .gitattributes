@@ -1,0 +1,4 @@
+* text=auto eol=lf
+
+# Treat notebooks as text for diffs (best-effort)
+*.ipynb linguist-generated=false
